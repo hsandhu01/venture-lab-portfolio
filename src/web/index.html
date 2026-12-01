@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build a business, tune its economy, and replay every decision. An entrepreneurship simulation platform by Harry Sandhu.">
+  <meta name="theme-color" content="#243de5"><title>Venture Lab — Learn by building</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#play"><img src="./mark.svg" alt="" width="38" height="38"><span>venture<span class="brand-light">lab</span></span></a>
+      <p class="eyebrow side-label">THE BUILDER’S WORKSPACE</p>
+      <nav aria-label="Applications">
+        <a href="#play" data-tab="play"><span class="nav-icon">◈</span><span>Play a simulation<small>Make your first dollar</small></span></a>
+        <a href="#studio" data-tab="studio"><span class="nav-icon">▧</span><span>Scenario studio<small>Design the economy</small></span></a>
+        <a href="#console" data-tab="console"><span class="nav-icon">⌘</span><span>Flight recorder<small>Inspect. Replay. Verify.</small></span></a>
+      </nav>
+      <div class="sidebar-note"><span class="tiny-logo">✳</span><strong>One engine.<br>Endless experiments.</strong><p>Play it. Change the rules.<br>See what happens.</p><a href="#about">Explore the platform</a></div>
+      <div class="profile"><div class="avatar">HS</div><div><strong>Harry Sandhu</strong><small>Independent portfolio project</small></div></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><div><span class="eyebrow">VENTURE LAB</span><span class="breadcrumb"> / </span><span id="workspace-name">Play a simulation</span></div><span id="runtime-badge" class="badge neutral">Browser sandbox</span></header>
+      <main id="main" tabindex="-1"></main>
+      <footer><span>Small decisions. Real lessons.</span><span>Original simulation · v0.1 · <a href="https://github.com/hsandhu01" target="_blank" rel="noreferrer">Built by Harry Sandhu</a></span></footer>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

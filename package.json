@@ -1,0 +1,17 @@
+{
+  "name": "venture-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A reusable entrepreneurship simulation engine, authoring studio and replay console.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "eval": "node scripts/eval.mjs",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "license": "MIT"
+}
