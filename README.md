@@ -4,7 +4,7 @@
 
 Built by Harry Sandhu as an independent technical portfolio. Original mechanics and content; not affiliated with Founders School.
 
-[Play the live demo](https://venture-lab-hsandhu.sandhu007.chatgpt.site) · [Browse the source](https://github.com/hsandhu01/venture-lab-portfolio)
+[Play the live demo](https://hsandhu01.github.io/venture-lab-portfolio/) · [Browse the source](https://github.com/hsandhu01/venture-lab-portfolio)
 
 ![Venture Lab gameplay workspace](docs/play-desktop.png)
 

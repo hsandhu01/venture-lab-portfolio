@@ -249,6 +249,7 @@ main.addEventListener('click',async event=> {
 window.addEventListener('hashchange',()=> {render(); window.scrollTo({top:0});});
 render();
 async function connectServer() {
+  if (document.querySelector('meta[name="venture-lab-runtime"][content="static"]')) return; // static build: browser sandbox only
   try {
     const health = await api('/api/health');
     if (health.runtime !== 'authoritative-sqlite') return;
